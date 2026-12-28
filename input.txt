@@ -1,0 +1,3 @@
+[Comment: This is a fictitious example case with randomly generated values, not a real patient. Replace the entire content of this file with your own case description. Remove this note before testing.]
+
+Patient with first diagnosis of low-risk prostate cancer, Gleason 3 + 3 = 6, iPSA 5.2 ng/ml, cT1c. 26.07.2025: Biopsy: Gleason-Score 3 + 3 = 6, 1 out of 14 biopsy cores positive for prostate cancer. What should be recommended?

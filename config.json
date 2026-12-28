@@ -1,0 +1,23 @@
+{
+    "_comment_url": "OpenAI-compatible API endpoint. The default below is a local Ollama installation.",
+    "url": "http://localhost:11434/v1",
+
+    "_comment_model": "Name of the model as provided by the endpoint. The model must support tool calling.",
+    "model": "gpt-oss:20b",
+
+    "_comment_iter": "Maximum number of agent iterations.",
+    "iter": 20,
+
+    "_comment_guidelines": "Insert the EXACT file names of the TXT files in the subfolder GuidelinesTXT here, WITHOUT the extension .txt. Example: GuidelinesTXT/My Guideline 2025.txt is entered as My Guideline 2025. The guideline full texts are not included for copyright reasons. Remove entries for which no TXT file is available.",
+    "guidelines": [
+        "Characterisation and classification of oligometastatic disease ESTRO EORTC consensus recommendation",
+        "Clinically Localized Prostate Cancer (AUA ASTRO)",
+        "EAU - EANM - ESTRO ESUR- Guidelines on Prostate Cancer 2025",
+        "ESTRO ACROP consensus guideline on IGRT for localized prostate cancer",
+        "GEC ESTRO ACROP prostate brachytherapy guideline",
+        "German AWMF S3 Guideline Prostate Cancer 2025",
+        "NCCN Clinical Pracice Guidelines in Oncology - Prostate Cancer 2025",
+        "Recommendations for androgen deprivation therapy with EBRT in prostate cancer (ESTRO ACROP)",
+        "Recommendations for radiation therapy in oligometastatic prostate cancer (ESTRO ACROP)"
+    ]
+}
